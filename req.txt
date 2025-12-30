@@ -1,0 +1,9 @@
+redis
+loguru
+anyio==4.3.0
+colorama
+fastapi
+fastapi-utils
+icecream==2.1.3
+uvicorn[standard]
+websocket

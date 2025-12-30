@@ -1,0 +1,14 @@
+[Unit]
+Description="Web socket server для уведомлений"
+After=syslog.target
+After=network.target
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/prod/OnlineOrder/websocker_notificator
+ExecStart=/home/prod/OnlineOrder/websocker_notificator/env/bin/python3 server.py
+
+RestartSec=10
+Restart=always
+[Install]
+WantedBy=multi-user.target
